@@ -206,5 +206,9 @@ BOARD_WLAN_DEVICE := MediaTek
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
+# Charger
+BOARD_CHARGER_ENABLE_SUSPEND := true
+BOARD_CHARGER_SHOW_PERCENTAGE := true
+
 # Inherit the proprietary files
 include vendor/samsung/a13ve/BoardConfigVendor.mk
