@@ -235,6 +235,9 @@ ro.vendor.num_md_protocol=2
 ro.vendor.sec.radio.def_network=9
 ro.vendor.sim_me_lock_mode=0
 vendor.sec.rild.libpath=/vendor/lib64/libsec-ril.so
+ro.vendor.multisim.simslotcount=2
+ro.vendor.radio.default_network=9
+
 
 # Security
 ro.security.keystore.keytype=sakv2,gak,
@@ -279,3 +282,8 @@ ro.vendor.mtk_wfd_support=1
 ro.vendor.wfd.dummy.enable=0
 ro.vendor.wfd.iframesize.level=0
 vendor.connsys.driver.ready=no
+
+# Fingerprint
+ro.vendor.fingerprint.type=side
+ro.vendor.fingerprint.supports_gestures=true
+ro.vendor.fingerprint.sensor_location=1080|450|350|local:4630947232161729154
