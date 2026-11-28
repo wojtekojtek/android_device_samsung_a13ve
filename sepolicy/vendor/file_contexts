@@ -1,5 +1,5 @@
 # Camera
-/(vendor|system/vendor)/bin/hw/vendor\.samsung\.hardware\.camera\.provider@4\.[0-9]-service_64      u:object_r:hal_camera_default_exec:s0
+/(vendor|system/vendor)/bin/hw/vendor\.samsung\.hardware\.camera\.provider@4\.[0-9]-service(_64)?      u:object_r:hal_camera_default_exec:s0
 
 # cgroup
 /dev/cpuset/cpus                                                    u:object_r:cgroup:s0
