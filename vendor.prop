@@ -270,6 +270,10 @@ debug.sf.auto_latch_unsignaled=0
 ro.vendor.mtk_tee_gp_support=1
 ro.vendor.mtk_teegris_tee_support=1
 
+# Vibrator
+ro.vendor.vibrator_hal.click_duration=80
+ro.vendor.vibrator_hal.tick_duration=40
+
 # Wi-Fi
 persist.vendor.connsys.chipid=-1
 persist.vendor.connsys.dynamic.dump=0
