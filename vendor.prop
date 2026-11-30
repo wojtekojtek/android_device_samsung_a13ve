@@ -81,6 +81,7 @@ ro.vendor.widevine_wrapped_keybox_path=/mnt/vendor/efs
 # FM Radio
 persist.vendor.connsys.fm_chipid=mt6631
 ro.vendor.fm.platform=mt6631
+ro.vendor.fm.use_audio_session=false
 
 # FS-verity
 ro.apk_verity.mode=2
