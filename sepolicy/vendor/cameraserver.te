@@ -3,3 +3,8 @@ allow cameraserver hal_camera_default:binder transfer;
 
 get_prop(cameraserver, vendor_sec_camera_prop)
 get_prop(cameraserver, sec_camera_prop)
+
+# Torch strength control: cameraserver accesses the camera flash sysfs node.
+allow cameraserver sysfs_camera:dir search;
+allow cameraserver sysfs_camera_writable:dir search;
+allow cameraserver sysfs_camera_writable:file rw_file_perms;
