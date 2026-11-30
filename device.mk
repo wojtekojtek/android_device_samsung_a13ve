@@ -84,6 +84,10 @@ PRODUCT_PACKAGES += \
     android.frameworks.cameraservice.device@2.1.vendor \
     android.frameworks.cameraservice.service@2.2.vendor
 
+# Torch
+$(call soong_config_set_bool,camera,ext_lib,true)
+$(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH)/configs/camera:libcameraservice_extension.a13ve)
+
 PRODUCT_PACKAGES += \
     libgui_vendor
 

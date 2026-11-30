@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_library_static {
+    name: "libcameraservice_extension.a13ve",
+    srcs: ["CameraProviderExtension.cpp"],
+    header_libs: ["libbase_headers"],
+}
