@@ -1305,7 +1305,7 @@ vendor/etc/init/init.cccirpcd.rc
 vendor/etc/init/init.vendor.onebinary.rc
 vendor/etc/init/init.vendor.rilcommon.rc
 vendor/etc/init/md_monitor.rc
-vendor/etc/init/vendor.sem.rilchip.rc
+vendor/etc/init/vendor.samsung.rilchip.mediatek.rc
 vendor/etc/init/volte_clientapi_ua.rc
 vendor/etc/init/volte_rcs_ua.rc
 vendor/etc/locale/plmn_delta_eng.bin
