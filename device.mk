@@ -327,6 +327,10 @@ include $(LOCAL_PATH)/vendor_logtag.mk
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
 
+# Lineage Health
+PRODUCT_PACKAGES += \
+    vendor.lineage.health-service.default
+
 # Radio
 PRODUCT_PACKAGES += \
     android.hardware.radio.config@1.2.vendor \
