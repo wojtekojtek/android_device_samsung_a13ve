@@ -1,3 +1,4 @@
 allow hal_nfc_default hal_nfc_hwservice:hwservice_manager { add find };
 
 get_prop(hal_nfc_default, product_ship_prop)
+allow hal_nfc_default hidl_base_hwservice:hwservice_manager add;

@@ -1,0 +1,1 @@
+allow hal_keymint_default tz_user_device:chr_file rw_file_perms;

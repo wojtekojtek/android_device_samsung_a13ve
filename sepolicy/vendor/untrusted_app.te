@@ -1,1 +1,2 @@
 get_prop(untrusted_app, vendor_sec_camera_prop)
+dontaudit untrusted_app unlabeled:filesystem getattr;
