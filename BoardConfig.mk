@@ -83,6 +83,7 @@ TARGET_KERNEL_SOURCE := kernel/samsung/a13ve
 TARGET_KERNEL_CONFIG := a13ve_defconfig
 TARGET_KERNEL_CLANG_COMPILE := true
 TARGET_KERNEL_CLANG_VERSION := r383902
+TARGET_KERNEL_CROSS_COMPILE_PREFIX := $(abspath kernel/samsung/a13ve/toolchain/toolchains-gcc-10.3.0/bin)/aarch64-buildroot-linux-gnu-
 BOARD_KERNEL_IMAGE_NAME := Image.gz
 
 # BOARD_VENDOR_KERNEL_MODULES += $(wildcard $(DEVICE_PATH)-kernel/vendor-modules/*.ko)
