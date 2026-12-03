@@ -12,3 +12,4 @@ allow hal_sec_inputdev_default mnt_vendor_file:dir search;
 
 allow hal_sec_inputdev_default hal_sec_inputdev_hwservice:hwservice_manager { add find };
 allow hal_sec_inputdev_default hidl_base_hwservice:hwservice_manager add;
+allow hal_sec_inputdev_default efs_file:file rw_file_perms;
