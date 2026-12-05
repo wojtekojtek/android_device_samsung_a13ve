@@ -23,8 +23,7 @@ PRODUCT_MODEL := SM-A137F
 PRODUCT_GMS_CLIENTID_BASE := android-samsung-ss
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    TARGET_DEVICE=a13ve \
-    PRODUCT_NAME=a13xx \
-    PRIVATE_BUILD_DESC="a13vensxx-user 14 UP1A.231005.007 A137FXXS8EXJ1 release-keys"
+    BuildDesc="a13vensxx-user 14 UP1A.231005.007 A137FXXS8EXJ1 release-keys" \
+    BuildFingerprint=samsung/a13vensxx/a13ve:14/UP1A.231005.007/A137FXXS8EXJ1:user/release-keys
 
 BUILD_FINGERPRINT := samsung/a13vensxx/a13ve:14/UP1A.231005.007/A137FXXS8EXJ1:user/release-keys
