@@ -1567,3 +1567,7 @@ service charger /system/bin/charger
     file /sys/fs/pstore/console-ramoops-0 r
     file /sys/fs/pstore/console-ramoops r
     file /proc/last_kmsg r
+
+# TEE
+on early-init && property:ro.boot.bootloader=A137FXXS9EYE2
+    mount none /vendor/tee_s9 /vendor/tee bind
