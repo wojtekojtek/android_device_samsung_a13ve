@@ -54,3 +54,4 @@ void setTorchStrengthLevelExt(int32_t torchStrength, bool enabled) {
             }
         }).detach();
     }
+}
