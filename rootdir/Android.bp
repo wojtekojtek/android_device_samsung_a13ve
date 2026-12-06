@@ -91,6 +91,18 @@ prebuilt_etc {
     vendor: true,
 }
 
+// DSDS cold-boot workaround
+sh_binary {
+    name: "ril_dds.sh",
+    src: "etc/ril_dds.sh",
+}
+
+prebuilt_etc {
+    name: "init.ril_dds.rc",
+    src: "etc/init.ril_dds.rc",
+    sub_dir: "init",
+}
+
 // fstab
 prebuilt_etc {
     name: "fstab.mt6768",
