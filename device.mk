@@ -478,6 +478,7 @@ PRODUCT_PACKAGES += \
     libcurl_32 \
     libnl_32
 
+ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
 # Prebuilt kernel modules
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)-kernel/vendor-modules/kheaders.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/kheaders.ko \
@@ -486,6 +487,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)-kernel/vendor-modules/tcp_htcp.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/tcp_htcp.ko \
     $(LOCAL_PATH)-kernel/vendor-modules/tcp_westwood.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/tcp_westwood.ko \
     $(LOCAL_PATH)-kernel/vendor-modules/trace_mmstat.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/trace_mmstat.ko
+endif
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/samsung/a13ve/a13ve-vendor.mk)
