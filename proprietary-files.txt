@@ -1411,7 +1411,6 @@ vendor/etc/virtual-spn-conf-by-efspn.xml
 vendor/etc/virtual-spn-conf-by-imsi.xml
 
 # Radio (IMS)
-system/framework/mediatek-common.jar
 system/framework/mediatek-framework.jar
 system/framework/mediatek-ims-base.jar
 system/priv-app/imsservice/imsservice.apk|9d88ea1e52476f6efb8c0031c951b70e32c8f662
