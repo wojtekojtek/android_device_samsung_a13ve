@@ -124,7 +124,7 @@ PRODUCT_PACKAGES += \
     libvulkan
 
 PRODUCT_PACKAGES += \
-    android.hardware.memtrack-service.mediatek-mali
+    android.hardware.memtrack-service.mediatek
 
 PRODUCT_PACKAGES += \
     gralloc.default \
@@ -221,9 +221,9 @@ PRODUCT_COPY_FILES += \
 
 # NDK
 PRODUCT_PACKAGES += \
-    android.hardware.common-V2-ndk_platform.vendor \
-    android.hardware.light-V1-ndk_platform.vendor \
-    android.hardware.power-V2-ndk_platform.vendor
+    android.hardware.common-V2-ndk.vendor \
+    android.hardware.light-V1-ndk.vendor \
+    android.hardware.power-V2-ndk.vendor
 
 # Neural Networks
 PRODUCT_PACKAGES += \
