@@ -93,7 +93,7 @@ PRODUCT_PACKAGES += \
 
 # CAS
 PRODUCT_PACKAGES += \
-    android.hardware.cas@1.2-service-lazy
+    android.hardware.cas@1.2-service-lazy:32
 
 # Cgroup
 PRODUCT_COPY_FILES += \
