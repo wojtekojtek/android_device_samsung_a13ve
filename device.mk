@@ -374,7 +374,9 @@ PRODUCT_PACKAGES += \
     init.recovery.mt6768.rc \
     init.recovery.mt6769t.rc \
     init.recovery.samsung.rc \
+    init.ril_dds.rc \
     init.target.rc \
+    ril_dds.sh \
     ueventd.mtk.rc
 
 PRODUCT_COPY_FILES += \

@@ -1,0 +1,15 @@
+# DSDS cold-boot workaround
+service ril_dds /system/bin/sh /system/bin/ril_dds.sh
+    class late_start
+    user root
+    group root
+    seclabel u:r:su:s0
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start ril_dds
+
+on property:sys.ril.dds.restart=1
+    restart ril-daemon
+    setprop sys.ril.dds.restart 0
