@@ -1571,3 +1571,6 @@ service charger /system/bin/charger
 # TEE
 on early-init && property:ro.boot.bootloader=A137FXXS9EYE2
     mount none /vendor/s9_tee /vendor/tee bind
+
+on boot
+    start dmc_core
