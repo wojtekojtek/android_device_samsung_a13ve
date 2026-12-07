@@ -96,7 +96,7 @@ $(call soong_config_set_bool,samsungVibratorVars,duration_amplitude,true)
 
 # CAS
 PRODUCT_PACKAGES += \
-    android.hardware.cas@1.2-service-lazy:32
+    android.hardware.cas@1.2-service:32
 
 # Cgroup
 PRODUCT_COPY_FILES += \
