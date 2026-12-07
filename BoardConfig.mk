@@ -118,6 +118,8 @@ TARGET_COPY_OUT_SYSTEM_EXT := system_ext
 
 BOARD_USES_METADATA_PARTITION := true
 
+AB_OTA_UPDATER := false
+
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 
 # Platform
