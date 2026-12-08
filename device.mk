@@ -491,3 +491,7 @@ endif
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/samsung/a13ve/a13ve-vendor.mk)
+
+# libbase legacy ABI shim for vendor blobs built against pre-Android 16 libbase
+PRODUCT_PACKAGES += \
+    libbase_compat
