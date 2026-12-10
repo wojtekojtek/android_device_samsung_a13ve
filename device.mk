@@ -375,7 +375,7 @@ PRODUCT_PACKAGES += \
     init.connectivity.rc \
     init.modem.rc \
     init.mt6768.rc \
-    init.a13ve.usb.rc \
+    init.mt6768.usb.rc \
     init.mt6769t.rc \
     init.project.rc \
     init_connectivity.rc \
@@ -429,7 +429,10 @@ PRODUCT_PACKAGES += \
 
 # USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb@1.3.vendor
+    android.hardware.usb@1.3.vendor \
+    android.hardware.usb.gadget-service.mediatek
+
+PRODUCT_VENDOR_PROPERTIES += vendor.usb.controller=musb-hdrc
 
 # Vibrator
 PRODUCT_PACKAGES += \
