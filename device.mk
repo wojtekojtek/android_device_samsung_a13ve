@@ -353,7 +353,7 @@ PRODUCT_PACKAGES += \
 
 # Radio (IMS)
 PRODUCT_BOOT_JARS += \
-    mediatek-common \
+    system_ext:mediatek-common \
     mediatek-framework \
     mediatek-ims-base
 
