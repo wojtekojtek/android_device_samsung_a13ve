@@ -1,1 +1,3 @@
 get_prop(priv_app, vendor_sec_camera_prop)
+
+get_prop(priv_app, camera2_extensions_prop)
