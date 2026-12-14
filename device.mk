@@ -10,6 +10,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 # Enable updating of APEXes
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
+# ION
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Non AB
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
