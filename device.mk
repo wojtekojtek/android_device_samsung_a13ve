@@ -448,7 +448,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
-    libwifi-hal-wrapper \
     wpa_supplicant \
     libnetutils.vendor
 
@@ -466,7 +465,6 @@ PRODUCT_PACKAGES += \
     libcurl_32 \
     libnl_32
 
-$(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
 
 ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
 # Prebuilt kernel modules
