@@ -17,6 +17,8 @@ $(call soong_config_set_bool,libion,legacy_impl,true)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
 PRODUCT_PACKAGES += \
+    libui \
+    libui_shim.vendor \
     libutils \
     libutils-v32
 
