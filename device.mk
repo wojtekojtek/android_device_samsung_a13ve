@@ -448,6 +448,9 @@ PRODUCT_COPY_FILES += \
     prebuilts/vndk/v33/arm64/arch-arm64-armv8-a/shared/vndk-sp/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion.so \
     prebuilts/vndk/v33/arm64/arch-arm-armv8-a/shared/vndk-sp/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib/libion.so
 
+# OTA
+PRODUCT_SYSTEM_PROPERTIES += lineage.updater.uri=https://hevmet.pl/api/v1/ota/lineage/a13ve.json
+
 # Wi-Fi
 PRODUCT_PACKAGES += \
     android.hardware.tetheroffload.config@1.0.vendor \
