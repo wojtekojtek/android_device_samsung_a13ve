@@ -93,6 +93,9 @@ persist.vendor.connsys.fm_chipid=mt6631
 ro.vendor.fm.platform=mt6631
 ro.vendor.fm.use_audio_session=false
 
+# FRP
+ro.frp.pst=/dev/block/by-name/frp
+
 # FS-verity
 ro.apk_verity.mode=2
 
