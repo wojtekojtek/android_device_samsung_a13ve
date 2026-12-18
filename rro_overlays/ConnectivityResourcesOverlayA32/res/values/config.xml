@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MT6768 uses usb0 (ncm.gs9) for USB tethering; don't claim it as ethernet client. -->
+    <string translatable="false" name="config_ethernet_iface_regex">eth\\d</string>
+</resources>
