@@ -1,0 +1,6 @@
+runtime_resource_overlay {
+    name: "ConnectivityResourcesOverlayA32",
+    theme: "ConnectivityResourcesOverlay",
+    sdk_version: "current",
+    product_specific: true
+}

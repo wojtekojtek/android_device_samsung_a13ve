@@ -250,6 +250,7 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
 
 PRODUCT_PACKAGES += \
     CarrierConfigOverlayA32 \
+    ConnectivityResourcesOverlayA32 \
     FrameworksResOverlayA32 \
     SettingsOverlayA32 \
     SettingsProviderOverlayA32 \
