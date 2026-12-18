@@ -13,6 +13,7 @@ ro.config.vc_call_vol_steps=11
 ro.vendor.mtk_audio_tuning_tool_ver=V2.2
 
 # Bluetooth
+ro.bt.bdaddr_path=/mnt/vendor/efs/bluetooth/bt_addr
 ro.vendor.bt.platform=connac1x
 ro.vendor.mtk.bt_sap_enable=true
 bluetooth.device.default_name=Galaxy A13 4G
