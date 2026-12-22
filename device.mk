@@ -133,7 +133,9 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     gralloc.default \
-    libgrallocusage.vendor
+    libgrallocusage.vendor \
+    libion.vendor \
+    libcodec2_vndk.vendor
 
 # DRM
 PRODUCT_PACKAGES += \
@@ -204,11 +206,26 @@ PRODUCT_PACKAGES += \
     android.hardware.media.c2@1.2.vendor \
     libavservices_minijail \
     libavservices_minijail_vendor \
+    libcodec2_hidl@1.0.vendor \
     libcodec2_hidl@1.2.vendor \
     libcodec2_simple_component \
     libsfplugin_ccodec_utils.vendor \
+    libstagefright_foundation-v33.vendor \
     libstagefright_softomx_plugin.vendor \
-    libstagefright_foundation-v33.vendor
+    libexif.vendor \
+    libpng.vendor \
+    libjsoncpp.vendor \
+    libsqlite.vendor \
+    libexpat.vendor \
+    libpcre2.vendor \
+    libprotobuf-cpp-lite.vendor \
+    libmedia_omx.vendor \
+    libstagefright_omx.vendor \
+    libstagefright_omx_utils.vendor \
+    libstagefright_xmlparser.vendor \
+    libstagefright_softomx.vendor \
+    libstagefright_bufferqueue_helper.vendor \
+    libstagefright_foundation.vendor
 
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/media,$(TARGET_COPY_OUT_VENDOR)/etc)
@@ -428,6 +445,7 @@ PRODUCT_PACKAGES += \
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb@1.3.vendor \
+    android.hardware.usb-service.mediatek \
     android.hardware.usb.gadget-service.mediatek
 
 PRODUCT_VENDOR_PROPERTIES += vendor.usb.controller=musb-hdrc
@@ -444,9 +462,7 @@ PRODUCT_COPY_FILES += \
     prebuilts/vndk/v31/arm64/arch-arm-armv8-a/shared/llndk-stub/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib/liblog-v31.so \
     prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/vndk-core/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder-v31.so \
     prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/vndk-sp/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlbase-v31.so \
-    prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/llndk-stub/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblog-v31.so \
-    prebuilts/vndk/v33/arm64/arch-arm64-armv8-a/shared/vndk-sp/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion.so \
-    prebuilts/vndk/v33/arm64/arch-arm-armv8-a/shared/vndk-sp/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib/libion.so
+    prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/llndk-stub/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblog-v31.so
 
 # OTA
 PRODUCT_SYSTEM_PROPERTIES += lineage.updater.uri=https://hevmet.pl/api/v1/ota/lineage/a13ve.json
