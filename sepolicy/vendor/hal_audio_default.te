@@ -14,3 +14,6 @@ binder_call(hal_audio_default, mtk_hal_power)
 get_prop(hal_audio_default, vendor_exported_system_prop)
 get_prop(hal_audio_default, vendor_radio_prop)
 get_prop(hal_audio_default, csc_prop)
+
+allow hal_audio_default efs_file:dir search;
+allow hal_audio_default efs_file:file r_file_perms;

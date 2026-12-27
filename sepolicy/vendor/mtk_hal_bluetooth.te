@@ -1,1 +1,4 @@
 get_prop(mtk_hal_bluetooth, zram_config_prop)
+
+allow mtk_hal_bluetooth efs_file:dir search;
+allow mtk_hal_bluetooth efs_file:file r_file_perms;
