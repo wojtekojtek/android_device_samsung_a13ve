@@ -17,8 +17,14 @@
 import common
 import re
 
+def FullOTA_InstallBegin(info):
+  common.ZipWriteStr(info.output_zip, "tee_fix.sh", info.input_zip.read("RADIO/tee_fix.sh"))
+  info.script.AppendExtra('package_extract_file("tee_fix.sh", "/tmp/tee_fix.sh");')
+  info.script.AppendExtra('run_program("/system/bin/sh", "/tmp/tee_fix.sh");')
+
 def FullOTA_InstallEnd(info):
   OTA_InstallEnd(info)
+  info.script.AppendExtra('run_program("/system/bin/sh", "/tmp/tee_fix.sh");')
   return
 
 def IncrementalOTA_InstallEnd(info):
