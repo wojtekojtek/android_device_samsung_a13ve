@@ -258,24 +258,15 @@ PRODUCT_PACKAGES += \
     libpcap
 
 # Overlays
-DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay-lineage
+DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
-PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
-    $(LOCAL_PATH)/overlay-lineage
-
 PRODUCT_PACKAGES += \
-    CarrierConfigOverlayA32 \
-    ConnectivityResourcesOverlayA32 \
-    FrameworksResOverlayA32 \
-    SettingsOverlayA32 \
-    SettingsProviderOverlayA32 \
-    SystemUIOverlayA32 \
-    TelephonyOverlayA32 \
-    TetheringConfigOverlayA32 \
-    WifiOverlayA32
+    CarrierConfigOverlay \
+    ConnectivityResourcesOverlay \
+    TetheringConfigOverlay \
+    WifiOverlay
 
 # Permissions
 PRODUCT_COPY_FILES += \
