@@ -191,11 +191,21 @@ PRODUCT_PACKAGES += \
 PRODUCT_USE_PROFILE_FOR_BOOT_IMAGE := true
 PRODUCT_DEX_PREOPT_BOOT_IMAGE_PROFILE_LOCATION := frameworks/base/config/boot-image-profile.txt
 
-# Keymaster
+# Keymint/Keymaster
 PRODUCT_PACKAGES += \
-    android.hardware.keymaster@4.0-service \
-    libkeymaster4_1support.vendor \
+    android.hardware.security.keymint-V1-ndk.vendor \
+    android.hardware.security.secureclock-V1-ndk.vendor \
+    android.hardware.security.sharedsecret-V1-ndk.vendor \
+    android.hardware.security.rkp-V3-ndk.vendor \
+    libkeymaster_portable \
     libpuresoftkeymasterdevice.vendor
+
+PRODUCT_PACKAGES += \
+    android.hardware.keymaster@4.0.vendor \
+    android.hardware.keymaster@4.1.vendor \
+    libkeymaster4support.vendor \
+    libkeymaster4_1support.vendor \
+    libkeymaster_portable.vendor
 
 PRODUCT_PACKAGES += \
     libkeystore-wifi-hidl \
@@ -453,7 +463,10 @@ PRODUCT_COPY_FILES += \
     prebuilts/vndk/v31/arm64/arch-arm-armv8-a/shared/llndk-stub/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib/liblog-v31.so \
     prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/vndk-core/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder-v31.so \
     prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/vndk-sp/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlbase-v31.so \
-    prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/llndk-stub/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblog-v31.so
+    prebuilts/vndk/v31/arm64/arch-arm64-armv8-a/shared/llndk-stub/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblog-v31.so \
+    prebuilts/vndk/v31/arm64/arch-arm-armv8-a/shared/vndk-core/android.hardware.security.keymint-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.security.keymint-V1-ndk_platform.so \
+    prebuilts/vndk/v31/arm64/arch-arm-armv8-a/shared/vndk-core/android.hardware.security.secureclock-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.security.secureclock-V1-ndk_platform.so \
+    prebuilts/vndk/v31/arm64/arch-arm-armv8-a/shared/vndk-core/android.hardware.security.sharedsecret-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.security.sharedsecret-V1-ndk_platform.so
 
 # OTA
 PRODUCT_SYSTEM_PROPERTIES += lineage.updater.uri=https://hevmet.pl/api/v1/ota/lineage/a13ve.json
