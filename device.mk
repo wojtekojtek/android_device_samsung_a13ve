@@ -221,7 +221,6 @@ PRODUCT_PACKAGES += \
     libcodec2_simple_component \
     libsfplugin_ccodec_utils.vendor \
     libstagefright_foundation-v33.vendor \
-    libstagefright_softomx_plugin.vendor \
     libexif.vendor \
     libpng.vendor \
     libjsoncpp.vendor \
@@ -231,9 +230,7 @@ PRODUCT_PACKAGES += \
     libprotobuf-cpp-lite.vendor \
     libmedia_omx.vendor \
     libstagefright_omx.vendor \
-    libstagefright_omx_utils.vendor \
     libstagefright_xmlparser.vendor \
-    libstagefright_softomx.vendor \
     libstagefright_bufferqueue_helper.vendor \
     libstagefright_foundation.vendor
 
