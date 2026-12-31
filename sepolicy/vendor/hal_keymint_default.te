@@ -1,2 +1,4 @@
 allow hal_keymint_default tz_user_device:chr_file rw_file_perms;
+allow hal_keymint_default efs_file:dir r_dir_perms;
+allow hal_keymint_default efs_file:file r_file_perms;
 get_prop(hal_keymint_default, vendor_tztsdaemon_prop)

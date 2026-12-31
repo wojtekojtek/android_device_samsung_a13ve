@@ -60,3 +60,7 @@ allow hal_camera_default sysfs_camera_writable:file rw_file_perms;
 allow hal_camera_default efs_file:dir search;
 allow hal_camera_default efs_file:file r_file_perms;
 allow hal_camera_default proc_mtk_jpeg:file rw_file_perms;
+allowxperm hal_camera_default proc_mtk_jpeg:file ioctl { 0x780b 0x780c };
+allow hal_camera_default sysfs_battery:dir search;
+allow hal_camera_default sysfs_battery:file r_file_perms;
+dontaudit hal_camera_default default_prop:file r_file_perms;
