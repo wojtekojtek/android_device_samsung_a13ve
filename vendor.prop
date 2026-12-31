@@ -97,9 +97,6 @@ ro.vendor.fm.use_audio_session=false
 # FRP
 ro.frp.pst=/dev/block/by-name/frp
 
-# FS-verity
-ro.apk_verity.mode=2
-
 # GPS
 ro.vendor.ap_info_monitor=0
 ro.vendor.gps.chrdev=gps_drv
